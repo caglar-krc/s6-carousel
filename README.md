@@ -1,3 +1,10 @@
+# PROJE HAKKINDA
+
+React ve Reactstrap kullanarak etkileşimli bir carousel bileşeni geliştirdim. Görseller arasında ileri-geri geçiş, gösterge noktalarıyla seçim ve geçiş animasyonlarını yönettim.
+
+
+
+
 # Carousel
 
 Tatil fikirleri konusunda kendine güvenen bir arkadaşın senden yardım istedi. Öneri isteyenlerle paylaşmak için basit bir sayfa yaptırmak istiyor. Görsel olarak etkileyici bazı ögeler kullanmanın tam sırası.
